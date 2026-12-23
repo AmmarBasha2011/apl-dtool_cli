@@ -1,0 +1,20 @@
+{
+  "name": "dtool_cli",
+  "package": "dtool-cli",
+  "version": "1.0.0",
+  "title": "مكتبة dtool_cli للغة APL",
+  "description": "مكتبة dtool_cli للغة APL. كلمات عربية للغة APL تلف حزمة dtool_cli.",
+  "entry": "dtool_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dtool-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dtool_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dtool_cli"
+}
